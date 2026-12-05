@@ -1,10 +1,10 @@
 {
   "_comentario": "Serie del valor de la Unidad de Medida Arancelaria (UMA) de la ley 27.423. NO esta copiada de ninguna tabla de terceros: cada valor se leyo del punto resolutivo de la acordada o resolucion de la CSJN que lo fija. El ultimo elemento de \"valores\" es el valor vigente.",
   "_por_que_vigencia_y_acto_son_dos_cosas": "La resolucion dice desde cuando rige el valor, y casi siempre lleva fecha POSTERIOR a esa. De los valores con fecha de acto y demora computable, todos salieron despues del dia desde el que rigen. Guardar una sola fecha obliga a elegir cual, y las dos hacen falta: \"vigencia\" es la que decide que valor corresponde a una regulacion, \"acto\" es la que dice si ese valor existia el dia en que se regulo. Confundirlas fue el error que tuvo esta pagina el 24/8/2026: mostraba como vigencia la fecha en que el sincronizador vio el valor.",
-  "_como_se_leyo": "De los 50 PDF de la CSJN, 42 tienen capa de texto y se leyeron con pdftotext buscando el par importe/vigencia del resolutivo. Los otros 8 --acordadas 36/2020, 1/2021, 7/2021, 12/2021, 21/2021, 4/2022, 12/2022 y res. 2722/2023-- dibujan las letras como trazos y no tienen texto: se rasterizaron y se leyeron a ojo. Las acordadas de 2018 y 2019 llevan la fecha del acto escrita a mano en el original; el valor y la vigencia estan impresos y se leyeron del texto, la fecha la aporto el autor leyendola. Esas llevan \"fecha_leida_a_mano\".",
+  "_como_se_leyo": "De los 51 PDF de la CSJN, 42 tienen capa de texto y se leyeron con pdftotext buscando el par importe/vigencia del resolutivo. Los otros 9 --acordadas 36/2020, 1/2021, 7/2021, 12/2021, 21/2021, 4/2022, 12/2022 y res. 2722/2023 y 1497/2024-- dibujan las letras como trazos y no tienen texto: se rasterizaron y se leyeron a ojo. Las acordadas de 2018 y 2019 llevan la fecha del acto escrita a mano en el original; el valor y la vigencia estan impresos y se leyeron del texto, la fecha la aporto el autor leyendola. Esas llevan \"fecha_leida_a_mano\".",
   "_lo_que_estaba_mal_afuera": "Dos compilaciones publicas atribuyen a la Acordada 4/2022 el valor de $8.183 desde abril de 2022. La acordada dice $7.439 a partir del 1 de enero de 2022; $8.183 y $9.001 los fijo la 12/2022, para abril y mayo. Enero de 2022 no figura en ninguna de las dos. Por eso la serie se reconstruyo de los actos y no se copio.",
   "fuente": "Acordadas y resoluciones SGA de la Corte Suprema de Justicia de la Nacion",
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-12-04",
   "valores": [
     {
       "valor": 1350,
@@ -303,6 +303,13 @@
       "norma": "Res. SGA 925/2024",
       "acto": "2024-04-30",
       "leido": "texto"
+    },
+    {
+      "valor": 52510,
+      "vigencia": "2024-04-01",
+      "norma": "Res. SGA 1497/2024",
+      "acto": "2024-06-06",
+      "leido": "imagen"
     },
     {
       "valor": 54716,
