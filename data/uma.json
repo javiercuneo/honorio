@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-20",
+  "actualizado": "2026-12-23",
   "historia": [
     {
       "valor": 102076,
@@ -34,6 +34,13 @@
       "url": "https://www.csjn.gov.ar/documentos/descargar?ID=183642",
       "vigencia": "2026-10-01",
       "capturado": "2026-11-20"
+    },
+    {
+      "valor": 112037,
+      "fuente": "Res. SGA n° 3576/2026",
+      "url": "https://www.csjn.gov.ar/documentos/descargar?ID=184554",
+      "vigencia": "2026-11-01",
+      "capturado": "2026-12-23"
     }
   ]
 }
